@@ -1,0 +1,4 @@
+{
+  "manifiesto": "{\"formato\":1,\"publicado\":\"2026-11-26T10:33:35.306Z\",\"contenido\":{\"version\":\"1.1.0\",\"programaMinimo\":\"1.1.0\",\"archivo\":\"contenido-1.1.0.paquete\",\"sha256\":\"793282d32d1a11818d6a68b054b094fc16b793ffb9517d1c6ee56143094a8786\",\"bytes\":3203014,\"notas\":\"Actualizaciones automáticas. Nuevo texto del aviso de firma: la firma confirma la recepción de la nómina, no la conformidad.\"}}",
+  "firma": "TlBB37djPgvkqCcjao9ag0dkyxeaC1CtY/B0TeqBxKc9JPoj1O9QmNHGVSBfb6SHoy+nRr1OBosI1mpx9G5YAQ=="
+}
